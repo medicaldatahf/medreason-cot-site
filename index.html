@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MedReason CoT | Medical Chain-of-Thought Data Project</title>
+    <meta
+      name="description"
+      content="MedReason CoT builds high-quality chain-of-thought datasets for medical reasoning, model evaluation, and safe AI research."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="mesh mesh-a"></div>
+    <div class="mesh mesh-b"></div>
+
+    <header class="container header">
+      <a class="brand" href="#home">
+        <span class="brand-mark"></span>
+        <span>MedReason CoT</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#pipeline">Pipeline</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero container reveal">
+        <p class="kicker">MEDICAL REASONING DATASET</p>
+        <h1>Building transparent chain-of-thought data for clinical AI.</h1>
+        <p class="lead">
+          We curate and validate medical reasoning traces that connect evidence, differential diagnosis, and
+          final decisions. Our goal is to improve reliability and safety in medical language models.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-solid" href="#about">Explore Project</a>
+          <a class="btn btn-outline" href="#contact">Collaborate</a>
+        </div>
+        <div class="metric-grid">
+          <article>
+            <h2>12,000+</h2>
+            <p>annotated cases</p>
+          </article>
+          <article>
+            <h2>4-stage</h2>
+            <p>quality review</p>
+          </article>
+          <article>
+            <h2>9</h2>
+            <p>medical specialties</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="container section reveal">
+        <div class="section-head">
+          <p class="kicker">PROJECT OVERVIEW</p>
+          <h2>Why this project matters</h2>
+        </div>
+        <div class="cards two-col">
+          <article class="card">
+            <h3>Current gap</h3>
+            <p>
+              Most medical benchmarks focus on final answers only. They miss the intermediate reasoning
+              process needed to evaluate whether a model reasons safely and correctly.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Our contribution</h3>
+            <p>
+              Each record includes a clinical question, supporting evidence snippets, structured chain-of-thought,
+              and a final answer linked to references and review notes.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="pipeline" class="container section reveal">
+        <div class="section-head">
+          <p class="kicker">DATA PIPELINE</p>
+          <h2>How we build the dataset</h2>
+        </div>
+        <div class="timeline">
+          <article class="step">
+            <span>01</span>
+            <div>
+              <h3>Case selection</h3>
+              <p>Collect clinical scenarios from trusted resources, guidelines, and exam-style questions.</p>
+            </div>
+          </article>
+          <article class="step">
+            <span>02</span>
+            <div>
+              <h3>Reasoning authoring</h3>
+              <p>Draft step-by-step rationales that separate assumptions, evidence, and clinical decisions.</p>
+            </div>
+          </article>
+          <article class="step">
+            <span>03</span>
+            <div>
+              <h3>Expert validation</h3>
+              <p>Medical reviewers verify accuracy, consistency, and safety constraints for each sample.</p>
+            </div>
+          </article>
+          <article class="step">
+            <span>04</span>
+            <div>
+              <h3>Benchmark release</h3>
+              <p>Publish versions, evaluate models, and continuously refine low-quality or ambiguous cases.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="team" class="container section reveal">
+        <div class="section-head">
+          <p class="kicker">TEAM</p>
+          <h2>People behind MedReason CoT</h2>
+        </div>
+        <p class="team-note">Update team members in <code>team-data.js</code>.</p>
+        <div id="team-grid" class="cards team-grid"></div>
+      </section>
+
+      <section id="contact" class="container section contact reveal">
+        <div>
+          <p class="kicker">CONTACT</p>
+          <h2>Open for research collaboration</h2>
+          <p>Interested in co-development, evaluation studies, or pilot deployment in medical AI?</p>
+        </div>
+        <a class="btn btn-solid" href="mailto:team@medreason-cot.org">team@medreason-cot.org</a>
+      </section>
+    </main>
+
+    <footer class="container footer">
+      <p>© 2026 MedReason CoT. Transparent reasoning for safer medical AI.</p>
+    </footer>
+
+    <script src="team-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
